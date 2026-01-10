@@ -5,9 +5,7 @@ all: build
 
 .PHONY: devcontainer_setup
 devcontainer_setup:
-	sudo dpkg --add-architecture arm64
-	sudo apt-get update
-	sudo apt-get build-dep . -y --host-architecture arm64
+	bash scripts/devcontainer_setup.sh
 
 #
 # Test
